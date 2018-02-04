@@ -42,7 +42,7 @@
 
 ## Simple Authentication
 * [ ] Google OAuth
-* [ ] Pass-phrase
+* [ ] [Pass-phrase](pass-phrase-authentication)
 
 ## Theme
 * [ ] Styling
@@ -63,3 +63,6 @@ This is necessary for metadata to show up when pages are scraped, e.g. when gene
 
 ### Waveform Generation
 Data points collected from audio data are drawn to SVG or an HTML canvas on client.
+
+### Pass-phrase Authentication
+Audigo was created primarily for my friends to use without the limitations that a large public-facing site would require. Authentication must exist to allow generous limitations, but be simple enough for my friends to gain easy access compared to a random visitor. Other than OAuth via Google, I will try a pass-phrase system that simply requires entering a short keyword or phrase that I will share privately with my friends. It's basically a VIP backstage pass.
