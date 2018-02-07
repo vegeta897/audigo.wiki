@@ -34,6 +34,7 @@
 * [ ] Query API
 * [ ] [Files converted](#file-conversion) to MP3
 * [x] Files served via static URL
+* [ ] Importing existing files to database
 
 ## User System
 * [ ] Find clips by user
