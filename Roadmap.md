@@ -43,7 +43,7 @@
 
 ## Simple Authentication
 * [ ] Google OAuth
-* [ ] [Pass-phrase](pass-phrase-authentication)
+* [ ] [Pass-phrase](#pass-phrase-authentication)
 
 ## Theme
 * [ ] Styling
